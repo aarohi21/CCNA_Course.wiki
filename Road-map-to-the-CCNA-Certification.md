@@ -17,7 +17,7 @@ It's interesting to note that taking the CCNA exams is open to anyone who meets 
 4. How to Get Certified A person must pass specific CCNA certification exams to become certified. They can pass either of the following:
 ICDN1 (100-101) or ICDN2 (200-101) Exams Combined CCNA (200-120) Exam The candidate must achieve a score of 80% or higher to pass the exams.
 
-5. Obtaining the Right Training for the Certification It would be foolish to attempt to pass the exam without prior training, regardless of experience level. Candidates who receive certified training from seasoned providers of training, like SevenMentor's [CCNA Course in Kolhapur (https://www.sevenmentor.com/ccna-course-in-kolhapur), have a better chance of passing the exam on the first attempt.
+5. Obtaining the Right Training for the Certification It would be foolish to attempt to pass the exam without prior training, regardless of experience level. Candidates who receive certified training from seasoned providers of training, like SevenMentor's [CCNA Course in Kolhapur](https://www.sevenmentor.com/ccna-course-in-kolhapur), have a better chance of passing the exam on the first attempt.
 There are a lot of various projects that change in method of conveyance, length, and viability. The individual is responsible for selecting a program that will suit them.
 When selecting a CCNA certification training program, keep these considerations in mind.
 Location: It's important to pick a convenient location for the training. These kinds of classes are offered by community colleges and other technical schools. They are also available online.
